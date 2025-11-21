@@ -1,0 +1,3 @@
+alice,password123
+bob,MyStrongPass!
+charlie,123456
